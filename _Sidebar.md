@@ -1,0 +1,31 @@
+* Entities
+  * Account
+  * Application
+  * Attachment
+  * Card
+  * ClientApplication
+  * Context
+  * Instance
+  * LoginSettings
+  * Mention
+  * Notification
+  * Relationship
+  * Report
+  * Results
+  * Status
+  * Tag
+  * Visibility
+* Resources
+  * Accounts
+  * Blocks
+  * Clients
+  * Favourites
+  * FollowRequests
+  * Instances
+  * Login
+  * Mutes
+  * Notifications
+  * Reports
+  * Search
+  * Statuses
+  * Timelines
